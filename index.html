@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mr. Broersma's Classes · DeMotte Christian</title>
+<link rel="icon" type="image/svg+xml" href="favicon.svg">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&family=Inter:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{--school:#0B1F44;--royal:#0048B0;--light:#E6EEF9;--ink:#1d2330;--muted:#5d6475;--line:#dfe2ea;--bg:#f5f7fb}
+  *{box-sizing:border-box}
+  body{margin:0;background:var(--bg);color:var(--ink);font-family:Inter,Arial,sans-serif;font-size:17px;line-height:1.55}
+  a{color:var(--royal)}
+  header.top{background:var(--school);color:#fff;border-bottom:4px solid var(--royal)}
+  header.top .in{max-width:960px;margin:0 auto;padding:10px 16px;display:flex;align-items:center;gap:18px;min-height:56px}
+  header.top .home{font-family:Lexend,Arial,sans-serif;font-weight:700;font-size:15px;letter-spacing:.02em}
+  main{max-width:960px;margin:0 auto;padding:24px 16px 64px}
+  h1,h2{font-family:Lexend,Arial,sans-serif;line-height:1.2;margin:0 0 .4em}
+  h2{font-size:22px;color:var(--school);margin-top:1.4em}
+  .hero{background:linear-gradient(135deg,var(--school) 0%,#123a7a 60%,var(--royal) 100%);color:#fff;border-radius:16px;padding:28px;margin-bottom:20px;display:flex;align-items:center;gap:28px;flex-wrap:wrap}
+  .hero img{width:260px;max-width:100%;height:auto}
+  .hero .words{flex:1;min-width:240px}
+  .hero h1{color:#fff;font-size:clamp(24px,4vw,34px)}
+  .hero p{margin:0;font-size:19px;opacity:.95}
+  .choices{list-style:none;padding:0;margin:0;display:grid;gap:14px;grid-template-columns:repeat(auto-fit,minmax(280px,1fr))}
+  .choice{display:flex;gap:16px;align-items:flex-start;background:#fff;border:1px solid var(--line);border-radius:14px;padding:20px}
+  .choice .n{flex:0 0 44px;height:44px;border-radius:11px;background:var(--light);color:var(--royal);font-family:Lexend,Arial,sans-serif;font-weight:700;font-size:20px;display:flex;align-items:center;justify-content:center}
+  .choice .t{flex:1;min-width:0}
+  .choice b{display:block;font-family:Lexend,Arial,sans-serif;font-size:20px;color:var(--school)}
+  .small{font-size:14px;color:var(--muted)}
+  .pill{display:inline-block;margin-top:10px;font-size:12px;font-weight:700;border-radius:99px;padding:3px 10px;background:#eef0f4;color:var(--muted)}
+  .note{background:var(--light);border-left:5px solid var(--royal);border-radius:8px;padding:12px 14px;margin-top:24px}
+  .note ul{margin:6px 0 0;padding-left:22px}
+  footer{max-width:960px;margin:0 auto;padding:0 16px 40px;color:var(--muted);font-size:14px}
+</style>
+</head>
+<body>
+<header class="top"><div class="in"><span class="home">Home</span></div></header>
+<main>
+  <div class="hero"><img src="img/logo-white.png" alt="DeMotte Christian">
+    <div class="words"><h1>Mr. Broersma's Classes</h1>
+    <p>Pick your class to find your units and lessons.</p></div></div>
+
+  <h2>Classes</h2>
+  <ul class="choices">
+    <li class="choice"><span class="n">1</span><span class="t"><b>Science</b>
+      <span class="small">8th Grade Science</span><br><span class="pill">Coming soon</span></span></li>
+    <li class="choice"><span class="n">2</span><span class="t"><b>Computer Science</b>
+      <span class="small">Middle school: 6th, 7th and 8th Grade<br>High school: CFDA</span><br><span class="pill">Coming soon</span></span></li>
+  </ul>
+
+  <div class="note"><b>Looking for your class right now?</b> Use your current class site:
+    <ul>
+      <li>8th Grade Science: <a href="https://science.dmcsemail.org">science.dmcsemail.org</a></li>
+      <li>6th–8th Grade Computer Science: <a href="https://cs.dmcsemail.org">cs.dmcsemail.org</a></li>
+      <li>CFDA: <a href="https://cfda.dmcsemail.org">cfda.dmcsemail.org</a></li>
+    </ul></div>
+</main>
+<footer>Mr. Broersma · DeMotte Christian</footer>
+</body>
+</html>
